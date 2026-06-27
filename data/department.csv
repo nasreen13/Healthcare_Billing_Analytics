@@ -1,0 +1,6 @@
+department_key,department_code,department_name
+1,DEP001,General Medicine
+2,DEP002,Cardiology
+3,DEP003,Neurology
+4,DEP004,Orthopedics
+5,DEP005,Pediatrics

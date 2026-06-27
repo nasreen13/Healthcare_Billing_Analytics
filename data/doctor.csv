@@ -1,0 +1,11 @@
+doctor_key,doctor_id,doctor_name,department_key,specialization
+1,D001,Doctor_001,1,General Physician
+2,D002,Doctor_002,2,Cardiologist
+3,D003,Doctor_003,3,Neurologist
+4,D004,Doctor_004,4,Orthopedic Surgeon
+5,D005,Doctor_005,5,Pediatrician
+6,D006,Doctor_006,1,General Physician
+7,D007,Doctor_007,2,Cardiologist
+8,D008,Doctor_008,3,Neurologist
+9,D009,Doctor_009,4,Orthopedic Surgeon
+10,D010,Doctor_010,5,Pediatrician
